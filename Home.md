@@ -3,7 +3,7 @@
 
 ### Commandes
 
-+ Joysticks et boutons (achetés sur 
++ Joysticks et boutons (https://www.arcadewinkel.nl/) 
 
 ### Son
 
