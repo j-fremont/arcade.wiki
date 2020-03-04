@@ -5,7 +5,7 @@
 
 + Joysticks et boutons (https://www.arcadewinkel.nl/) 
 
-### Son
+### Son (https://www.conrad.fr/)
 
 + Amplificateur Kemo M031N 3,5W
 + Haut-parleur Visaton FRS 5X 8ohms
