@@ -17,25 +17,25 @@ Calcul des valeurs de resistance.
 
 | Borne | Commande | retroarch.cfg |
 |---|---|---|
-| Digital 0 | Joueur 1 Haut |
-| Digital 1 | Joueur 1 Bas |
-| Digital 2 | Joueur 1 Gauche |
-| Digital 3 | Joueur 1 Droite |
-| Digital 4 | Joueur 1 Bouton Jaune |
-| Digital 5 | Joueur 1 Bouton Vert |
-| Digital 6 | Joueur 2 Haut |
-| Digital 7 | Joueur 2 Bas |
-| Digital 8 | Joueur 2 Gauche |
-| Digital 9 | Joueur 2 Droite |
-| Digital 10 | Joueur 2 Bouton Jaune |
-| Digital 11 | Joueur 2 Bouton Vert |
-| Digital 12 | Bouton Coins |
-| Digital 13 | Non utilisé |
-| Analog 0 Pont 1 | Joueur 1 Bouton Orange |
-| Analog 0 Pont 2 | Joueur 1 Bouton Bleu |
-| Analog 0 Pont 3 | Joueur 1 Bouton 1 joueur |
-| Analog 0 Pont 4 | Joueur 1 Bouton 2 joueurs |
-| Analog 1 Pont 1 | Joueur 2 Bouton Orange |
-| Analog 1 Pont 2 | Joueur 2 Bouton Bleu |
-| Analog 1 Pont 3 | Non utilisé |
-| Analog 1 Pont 4 | Non utilisé |
+| Digital 0 | Joueur 1 Haut | input_player1_up |
+| Digital 1 | Joueur 1 Bas | input_player1_down |
+| Digital 2 | Joueur 1 Gauche | input_player1_left |
+| Digital 3 | Joueur 1 Droite | input_player1_right |
+| Digital 4 | Joueur 1 Bouton Jaune | input_player1_a |
+| Digital 5 | Joueur 1 Bouton Vert | input_player1_b |
+| Digital 6 | Joueur 2 Haut | input_player2_up |
+| Digital 7 | Joueur 2 Bas | input_player2_down |
+| Digital 8 | Joueur 2 Gauche | input_player2_left |
+| Digital 9 | Joueur 2 Droite | input_player2_right |
+| Digital 10 | Joueur 2 Bouton Jaune | input_player2_a |
+| Digital 11 | Joueur 2 Bouton Vert | input_player2_b |
+| Digital 12 | Bouton Coins | input_player1_select |
+| Digital 13 | Non utilisé | |
+| Analog 0 Pont 1 | Joueur 1 Bouton Orange | input_player1_x |
+| Analog 0 Pont 2 | Joueur 1 Bouton Bleu | input_player1_y |
+| Analog 0 Pont 3 | Joueur 1 Bouton 1 joueur | input_player1_start |
+| Analog 0 Pont 4 | Joueur 1 Bouton 2 joueurs | input_player2_start |
+| Analog 1 Pont 1 | Joueur 2 Bouton Orange | input_player2_x |
+| Analog 1 Pont 2 | Joueur 2 Bouton Bleu | input_player2_y |
+| Analog 1 Pont 3 | Non utilisé | |
+| Analog 1 Pont 4 | Non utilisé | |
