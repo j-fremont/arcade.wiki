@@ -33,8 +33,8 @@ Calcul des valeurs de resistance.
 | Digital 13 | Non utilisé | |
 | Analog 0 Pont 1 | Joueur 1 Bouton Orange | input_player1_x |
 | Analog 0 Pont 2 | Joueur 1 Bouton Bleu | input_player1_y |
-| Analog 0 Pont 3 | Joueur 1 Bouton 1 joueur | input_player1_start |
-| Analog 0 Pont 4 | Joueur 1 Bouton 2 joueurs | input_player2_start |
+| Analog 0 Pont 3 | Bouton 1 joueur | input_player1_start |
+| Analog 0 Pont 4 | Bouton 2 joueurs | input_player2_start |
 | Analog 1 Pont 1 | Joueur 2 Bouton Orange | input_player2_x |
 | Analog 1 Pont 2 | Joueur 2 Bouton Bleu | input_player2_y |
 | Analog 1 Pont 3 | Non utilisé | |
