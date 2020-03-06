@@ -7,6 +7,8 @@ Seulement 13 entrées digitales sur l'Arduino.
 
 La solution utilisée est ici : http://modelleisenbahn.triskell.org/spip.php?article59.
 
+![pictures/diviseur.png](https://github.com/j-fremont/arcade/blob/master/pictures/diviseur.png)
+
 Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des-sorties-num%C3%A9riques-%C3%A0-larduino-le-74hc595.
 
 Calcul des valeurs de resistance.
