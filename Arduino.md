@@ -15,8 +15,8 @@ Calcul des valeurs de resistance.
 
 ### Branchement des bornes
 
-| Borne | Commande |
-|---|---|
+| Borne | Commande | retroarch.cfg |
+|---|---|---|
 | Digital 0 | Joueur 1 Haut |
 | Digital 1 | Joueur 1 Bas |
 | Digital 2 | Joueur 1 Gauche |
