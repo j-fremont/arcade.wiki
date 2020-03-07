@@ -14,3 +14,8 @@ https://www.conrad.fr/
 + Haut-parleur Visaton FRS 5X 8ohms
 + Potentiomètre 10Kohms
 + Fiche jack
+
+### Liens
+
++ https://www.element14.com/community/docs/DOC-80946/l/pik3a-the-raspberry-pi-3-ikea-retro-gaming-table
+
