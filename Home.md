@@ -19,3 +19,6 @@ https://www.conrad.fr/
 
 + https://www.element14.com/community/docs/DOC-80946/l/pik3a-the-raspberry-pi-3-ikea-retro-gaming-table
 
+### Schéma de branchement
+
+![pictures/arcade_bb.png](https://github.com/j-fremont/arcade/blob/master/pictures/arcade_bb.png)
