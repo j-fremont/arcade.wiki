@@ -14,6 +14,9 @@ Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des
 ### Calcul des valeurs de resistance.
 
 *Nous allons donc choisir un courant maximum d’environ 15mA, soit une résistance de R0=330Ω.*
++ R1=110
++ R2=220
++R3=680
 
 ### Branchement des bornes
 
