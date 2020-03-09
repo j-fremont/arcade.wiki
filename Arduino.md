@@ -11,7 +11,9 @@ La solution utilisée est ici : http://modelleisenbahn.triskell.org/spip.php?art
 
 Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des-sorties-num%C3%A9riques-%C3%A0-larduino-le-74hc595.
 
-Calcul des valeurs de resistance.
+### Calcul des valeurs de resistance.
+
+*Nous allons donc choisir un courant maximum d’environ 15mA, soit une résistance de R0=330Ω.*
 
 ### Branchement des bornes
 
