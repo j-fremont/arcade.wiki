@@ -15,15 +15,6 @@ Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des
 
 *Nous allons donc choisir un courant maximum d’environ 15mA, soit une résistance de R0=330Ω.*
 
-```mermaid
-graph TD
-A[Christmas] -->|Get money| B(Go shopping)
-B --> C{Let me think}
-C -->|One| D[Laptop]
-C -->|Two| E[iPhone]
-C -->|Three| F[Car]
-```
-
 + R1=110Ω
 + R2=220Ω
 + R3=680Ω
