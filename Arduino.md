@@ -15,7 +15,7 @@ Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des
 
 *Nous allons donc choisir un courant maximum d’environ 15mA, soit une résistance de R0=330Ω.*
 
-Inline math: `$\dfrac{ \tfrac{1}{2}[1-(\tfrac{1}{2})^n] }{ 1-\tfrac{1}{2} } = s_n$`.
+Inline math: `$y = x^2$`
 
 + R1=110Ω
 + R2=220Ω
