@@ -87,6 +87,7 @@ bt0      0V --- 0    -------------- +128 --------------
 + (Analog+128)/256 = 1 : bouton 1
 + (Analog+128)/256 = 2 : bouton 2
 + (Analog+128)/256 = 3 : bouton 3
++ (Analog+128)/256 = 4 : aucun bouton
 
 ### Branchement des bornes
 
