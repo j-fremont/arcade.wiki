@@ -15,7 +15,13 @@ Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des
 
 *Nous allons donc choisir un courant maximum d’environ 15mA, soit une résistance de R0=330Ω.*
 
-Inline math: `$y = x^2$`
+```AsciiMath
+oint_Cx^3 dx+4y^2 dy
+
+2=(((3-x)xx2)/(3-x))
+
+sum_(m=1)^oosum_(n=1)^oo(m^2 n)/(3^m(m3^n+n3^m)
+```
 
 + R1=110Ω
 + R2=220Ω
