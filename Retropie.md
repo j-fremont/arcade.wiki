@@ -5,3 +5,10 @@ Flasher la carte SD.
 ```bash
 $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
+
+# Partage Samba
+
+https://forum.projetsdiy.fr/t/activer-le-partage-de-fichier-samba-sur-retropie/53
+
+Puis smb://retropie/ dans l'explorateur de fichiers.
+
