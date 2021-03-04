@@ -23,6 +23,10 @@
 Commande pour pivoter la photo.
 
 ```bash
+$ sudo apt-get install imagemagick
+```
+
+```bash
 $ convert -rotate 90 DSCN7054_origin.JPG DSCN7054_rotate.JPG
 ```
 
