@@ -60,6 +60,10 @@ Une autre solution non testée : https://eskimon.fr/tuto-arduino-901-ajouter-des
 + R1+R2+R3=3,75/0,0038=987Ω
 + R3=987-110-220=680Ω
 
+### Implantation sur une stripboard
+
+![pictures/arcade_stripboard.png](https://github.com/j-fremont/arcade/blob/master/pictures/arcade_stripboard.png)
+
 ### Test de l'entrée analogique
 
 ```
