@@ -5,6 +5,7 @@ Flasher la carte SD.
 ```bash
 $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
+Copier retroarch.cfg dans /opt/retropie/configs/all.
 
 # Partage Samba
 
