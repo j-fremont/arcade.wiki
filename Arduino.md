@@ -87,11 +87,15 @@ bt0      0V --- 0    -------------- +128 --------------
                         00 00000000         00 10000000
 ```
 
-+ (Analog+128)/256 = 0 : bouton 0
-+ (Analog+128)/256 = 1 : bouton 1
-+ (Analog+128)/256 = 2 : bouton 2
-+ (Analog+128)/256 = 3 : bouton 3
++ (Analog+128)/256 = 0 : bouton 0 (fil orange)
++ (Analog+128)/256 = 1 : bouton 1 (fil jaune)
++ (Analog+128)/256 = 2 : bouton 2 (fil blanc)
++ (Analog+128)/256 = 3 : bouton 3 (fil noir)
 + (Analog+128)/256 = 4 : aucun bouton
+
+### Téléversement du sketch
+
+Sélectionner la carte "Arduino Uno", puis téléverser : dès le début du téléversement, faire un reset de l'Arduino Leonardo.
 
 ### Branchement des bornes
 
