@@ -93,10 +93,6 @@ bt0      0V --- 0    -------------- +128 --------------
 + (Analog+128)/256 = 3 : bouton 3 (fil noir)
 + (Analog+128)/256 = 4 : aucun bouton
 
-### Téléversement du sketch
-
-Sélectionner la carte "Arduino Uno", puis téléverser : dès le début du téléversement, faire un reset de l'Arduino Leonardo.
-
 ### Branchement des bornes
 
 | Borne | Commande | retroarch.cfg |
@@ -123,3 +119,17 @@ Sélectionner la carte "Arduino Uno", puis téléverser : dès le début du tél
 | Analog 1 Pont 2 | Joueur 2 Bouton Bleu | input_player2_y |
 | Analog 1 Pont 3 | Non utilisé | |
 | Analog 1 Pont 4 | Non utilisé | |
+
+### Téléversement du sketch
+
+Sélectionner la carte "Arduino Leonardo", puis téléverser.
+
+Dès l'apparition de "Téléversement...", faire un reset de l'Arduino Leonardo. Insister...
+
+
+
+
+
+
+
+
