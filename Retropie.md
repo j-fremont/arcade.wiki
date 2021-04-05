@@ -7,6 +7,8 @@ $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
 Copier retroarch.cfg dans /opt/retropie/configs/all.
 
+Copier es_input.cfg dans /opt/retropie/configs/all/emulationstation.
+
 # Partage Samba
 
 https://forum.projetsdiy.fr/t/activer-le-partage-de-fichier-samba-sur-retropie/53
