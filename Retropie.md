@@ -7,6 +7,48 @@ $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
 Copier retroarch.cfg dans /opt/retropie/configs/all.
 
+```
+input_player1_a = "u"
+input_player1_b = "h"
+input_player1_y = "g"
+input_player1_x = "y"
+input_player1_start = "enter"
+input_player1_select = "space"
+input_player1_l = ""
+input_player1_r = ""
+input_player1_left = "left"
+input_player1_right = "right"
+input_player1_up = "up"
+input_player1_down = "down"
+input_player1_l2 = ""
+input_player1_r2 = ""
+input_player1_l3 = ""
+input_player1_r3 = ""
+input_player2_a = "e"
+input_player2_b = "s"
+input_player2_y = "q"
+input_player2_x = "z"
+input_player2_start = "x"
+input_player2_select = "w"
+input_player2_l = ""
+input_player2_r = ""
+input_player2_left = "j"
+input_player2_right = "l"
+input_player2_up = "i"
+input_player2_down = "k"
+input_player2_l2 = ""
+input_player2_r2 = ""
+input_player2_l3 = ""
+input_player2_r3 = ""
+input_enable_hotkey = "space"
+input_exit_emulator = "enter"
+input_save_state = "u"
+input_load_state = "h"
+input_menu_toggle = "g"
+input_state_slot_increase_axis = "up"
+input_state_slot_decrease_axis = "down"
+```
+
 Copier es_input.cfg dans /opt/retropie/configs/all/emulationstation.
 
 Pour retroarch.cfg, on choisit des lettres du clavier qui sont les mêmes en QWERTY et AZERTY : éviter les problèmes avec la librairie Keyboard de l'Arduino.
