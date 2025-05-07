@@ -5,6 +5,24 @@ Flasher la carte SD.
 ```bash
 $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
+
+
+# Son
+
+Si le Raspberry ne produit aucun son, il faut configurer Retropie.
+
+Dans le menu principal (défilement des émulateurs) aller dans Retropie.
++ Puis aller dans Retropie setup.
++ Dans le menu Retropie-Setup Script, aller dans C - Configuration / tools.
++ Puis dans 194 - audiosettings.
++ Puis sélectionner I - Headphones.
+
+Rebooter le Raspberry.
+
+Il y a un menu Sound settings dans Emulation station également, accessible via Start, où on peut régler le volume et choisir HMDI, Headphones... Mais sans effet apparemment.
+
+# Commandes
+
 Copier retroarch.cfg dans /opt/retropie/configs/all.
 
 ```
