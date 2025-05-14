@@ -21,6 +21,21 @@ Rebooter le Raspberry.
 
 Il y a un menu Sound settings dans Emulation station également, accessible via Start, où on peut régler le volume et choisir HMDI, Headphones... Mais sans effet apparemment.
 
+# Clavier
+
+Pour configurer Retropie en clavier Azerty.
+
+Dans le menu principal (défilement des émulateurs) aller dans Retropie.
++ Puis aller dans Raspi-config.
++ Puis dans 4 - Localisation options.
++ Puis Keyboard.
++ Choisir un clavier Generic 105-key et un layout French.
++ Retourner dans 4 - Localisation options.
++ Puis dans Locale.
++ Désélectionner en_GB.UTF-8 et sélectionner fr_FR.UTF-8 (touche Espace).
+
+Redémarrer.
+
 # Commandes
 
 Copier retroarch.cfg dans /opt/retropie/configs/all.
