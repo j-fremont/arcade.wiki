@@ -10,8 +10,24 @@ EmulationStation est l'interface graphique de Retropie. Sa configuration est dan
 + ~/.emulationstation
 + /opt/emulationstation
 
+On peut configurer les inputs de EmulationStation depuis le menu. C'est ce qui a été fait avec un joypad Logitech et le clavier. Ils seront écrits dans ~/.emulationstation/es_input.cfg avec le code ASCII correspondant à chaque touche.
+
 RetroArch est l'interface de Libretro qui gère les émulateurs commençant par "lr". Sa configuration est dans :
 + /opt/retropie/configs
+
+On prend les mêmes touches pour les contrôles de EmulationStation et de RetroArch. Ce sont des mêmes touches en qwerty et azerty car pas trouvé comment configurer EmulationStation en azerty.
++ f (ASCII 102) : A player 1
++ d (ASCII 100) : B player 1
++ r (ASCII 114) : X player 1
++ e (ASCII 101) : Y player 1
++ space (ASCII 32) : SELECT
++ enter (ASCII 13) : START
+
+
+
+
+
+
 
 
 
