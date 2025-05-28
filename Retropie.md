@@ -6,9 +6,14 @@ Flasher la carte SD.
 $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
 
-EmulationStation est l'interface graphique de Retropie. Il a sa propre configuration dans :
+EmulationStation est l'interface graphique de Retropie. Sa configuration est dans :
 + ~/.emulationstation
 + /opt/emulationstation
+
+RetroArch est l'interface de Libretro qui gère les émulateurs commençant par "lr". Sa configuration est dans :
++ /opt/retropie/configs
+
+
 
 
 
