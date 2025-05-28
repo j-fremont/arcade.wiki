@@ -6,6 +6,14 @@ Flasher la carte SD.
 $ dd bs=4M if=retropie-4.4-rpi2_rpi3.img of=/dev/sdb
 ```
 
+EmulationStation est l'interface graphique de Retropie. Il a sa propre configuration dans :
++ ~/.emulationstation
++ /opt/emulationstation
+
+
+
+
+
 
 # Son
 
