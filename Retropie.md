@@ -20,8 +20,25 @@ On prend les mêmes touches pour les contrôles de EmulationStation et de RetroA
 + d (ASCII 100) : B player 1
 + r (ASCII 114) : X player 1
 + e (ASCII 101) : Y player 1
++ c : L player 1
++ v : R player 1
++ left : LEFT player 1
++ right : RIGHT player 1
++ up : UP player 1
++ down : DOWN player 1
 + space (ASCII 32) : SELECT
 + enter (ASCII 13) : START
++ h : A player 2
++ g : B player 2
++ y : X player 2
++ t : Y player 2
++ u : LEFT player 2
++ p : RIGHT player 2
++ o : UP player 2
++ i : DOWN player 2
++ b : L player 2
++ n : R player 2
+
 
 
 
